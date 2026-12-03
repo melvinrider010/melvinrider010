@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="1810" viewBox="0 0 1000 1810" role="img" aria-labelledby="title desc">
+<title id="title">Melvin S. Moses — Software Developer</title>
+<desc id="desc">Neon terminal profile layout with Melvin's experience, backend toolkit, AI engineering interests and contact links.</desc>
+<defs>
+ <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#050916"/><stop offset=".55" stop-color="#0b1030"/><stop offset="1" stop-color="#090b20"/></linearGradient>
+ <linearGradient id="edge" x2="1" y2="1"><stop stop-color="#22e6ff"/><stop offset=".5" stop-color="#456dff"/><stop offset="1" stop-color="#bd55ff"/></linearGradient>
+ <linearGradient id="panel" x2="1"><stop stop-color="#0c1740"/><stop offset="1" stop-color="#111036"/></linearGradient>
+ <radialGradient id="aura"><stop stop-color="#203c99" stop-opacity=".85"/><stop offset="1" stop-color="#0a1029" stop-opacity="0"/></radialGradient>
+ <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#869dff" stroke-opacity=".07"/></pattern>
+ <filter id="glow" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+ <style>
+ text{font-family:Consolas,'Courier New',monospace}.r{opacity:0;animation:up .7s cubic-bezier(.2,.7,.2,1) forwards;animation-delay:var(--d,0s)}@keyframes up{to{opacity:1}}.pulse{animation:pulse 2.2s ease-in-out infinite}@keyframes pulse{50%{opacity:.32}}.float{animation:float 4s ease-in-out infinite}@keyframes float{50%{transform:translateY(-6px)}}.scan{animation:scan 5s linear infinite}@keyframes scan{from{transform:translateY(0)}to{transform:translateY(255px)}}.twinkle{animation:twinkle 2s ease-in-out infinite alternate}@keyframes twinkle{to{opacity:.2}}@media(prefers-reduced-motion:reduce){*{animation:none!important;opacity:1!important}}
+ </style>
+</defs>
+<rect width="1000" height="1810" rx="28" fill="#070a14"/>
+<rect x="24" y="24" width="952" height="1762" rx="30" fill="url(#bg)" stroke="url(#edge)" stroke-width="2.5"/>
+<rect x="44" y="42" width="912" height="56" rx="14" fill="#0a102b" stroke="#253c7e"/>
+<circle cx="68" cy="70" r="6" fill="#ff6178"/><circle cx="90" cy="70" r="6" fill="#ffca58"/><circle cx="112" cy="70" r="6" fill="#30e6a8"/>
+<text x="140" y="77" fill="#e6eeff" font-size="17">melvinrider010  /  README.md</text><text x="930" y="76" text-anchor="end" fill="#7489c1" font-size="12">PROFILE SYSTEM</text>
+<!-- Main profile card -->
+<rect x="44" y="120" width="912" height="820" rx="20" fill="url(#panel)" stroke="#354b9a" stroke-width="1.5"/>
+<text x="66" y="151" fill="#28eaff" font-size="13" letter-spacing="2.5">PROFILE CARD</text>
+<!-- Visual panel and particle field -->
+<rect x="66" y="172" width="330" height="370" rx="10" fill="#111b40" stroke="#24e8ee" stroke-width="1.5"/>
+<rect x="68" y="174" width="326" height="366" rx="9" fill="url(#aura)"/><rect x="68" y="174" width="326" height="366" rx="9" fill="url(#grid)"/>
+<path d="M84 190h24M84 190v24M378 190h-24M378 190v24M84 526h24M84 526v-24M378 526h-24M378 526v-24" fill="none" stroke="#27eaff" stroke-width="1.5"/>
+<g class="float"><circle cx="231" cy="344" r="111" fill="#10183c" stroke="#4a54bb" stroke-width="1.5"/><circle cx="231" cy="344" r="91" fill="none" stroke="#25dff5" stroke-opacity=".75" stroke-dasharray="2 8"/><circle cx="231" cy="344" r="72" fill="#101a3b" stroke="#b856ff" stroke-opacity=".8"/><text x="231" y="370" text-anchor="middle" fill="#38dcff" font-size="63" font-weight="700" filter="url(#glow)">MM</text></g>
+<g fill="#ff54dc"><circle class="twinkle" cx="140" cy="270" r="2"/><circle class="twinkle" cx="320" cy="286" r="2.4"/><circle class="twinkle" cx="147" cy="418" r="2.2"/><circle class="twinkle" cx="324" cy="439" r="1.8"/><circle class="twinkle" cx="201" cy="228" r="1.8"/><circle class="twinkle" cx="275" cy="475" r="2"/></g>
+<rect x="68" y="492" width="326" height="48" fill="#071028" opacity=".94"/><text x="84" y="521" fill="#33e9f5" font-size="13" letter-spacing="2">MELVIN S. MOSES</text>
+<rect x="66" y="558" width="330" height="354" rx="10" fill="#080d27" stroke="#277bb6" stroke-width="1.5"/>
+<text x="88" y="591" fill="#b856ff" font-size="12" letter-spacing="2">BUILDING WITH BACKEND + AI</text><rect class="scan" x="72" y="610" width="318" height="2" fill="#27eaff" opacity=".5"/>
+<g class="pulse" fill="#8c6bff"><circle cx="110" cy="680" r="2"/><circle cx="138" cy="680" r="2"/><circle cx="166" cy="680" r="2"/><circle cx="194" cy="680" r="2"/><circle cx="222" cy="680" r="2"/><circle cx="250" cy="680" r="2"/><circle cx="278" cy="680" r="2"/><circle cx="306" cy="680" r="2"/><circle cx="334" cy="680" r="2"/><circle cx="110" cy="710" r="2"/><circle cx="138" cy="710" r="2"/><circle cx="166" cy="710" r="2"/><circle cx="194" cy="710" r="2"/><circle cx="222" cy="710" r="2"/><circle cx="250" cy="710" r="2"/><circle cx="278" cy="710" r="2"/><circle cx="306" cy="710" r="2"/><circle cx="334" cy="710" r="2"/><circle cx="110" cy="740" r="2"/><circle cx="138" cy="740" r="2"/><circle cx="166" cy="740" r="2"/><circle cx="194" cy="740" r="2"/><circle cx="222" cy="740" r="2"/><circle cx="250" cy="740" r="2"/><circle cx="278" cy="740" r="2"/><circle cx="306" cy="740" r="2"/><circle cx="334" cy="740" r="2"/><circle cx="110" cy="770" r="2"/><circle cx="138" cy="770" r="2"/><circle cx="166" cy="770" r="2"/><circle cx="194" cy="770" r="2"/><circle cx="222" cy="770" r="2"/><circle cx="250" cy="770" r="2"/><circle cx="278" cy="770" r="2"/><circle cx="306" cy="770" r="2"/><circle cx="334" cy="770" r="2"/><circle cx="110" cy="800" r="2"/><circle cx="138" cy="800" r="2"/><circle cx="166" cy="800" r="2"/><circle cx="194" cy="800" r="2"/><circle cx="222" cy="800" r="2"/><circle cx="250" cy="800" r="2"/><circle cx="278" cy="800" r="2"/><circle cx="306" cy="800" r="2"/><circle cx="334" cy="800" r="2"/></g>
+<text x="231" y="876" text-anchor="middle" fill="#ec70de" font-size="12">ERP  ·  BACKEND  ·  AI</text>
+<!-- Profile information -->
+<text x="426" y="190" fill="#26e8f6" font-size="14" letter-spacing="2.5">PROFILE INFO</text>
+<g font-size="13"><text x="426" y="232" fill="#9f7cff">SUBJECT</text><text x="565" y="232" fill="#f3f5ff">Melvin S. Moses</text>
+<text x="426" y="269" fill="#9f7cff">ROLE</text><text x="565" y="269" fill="#e1e9ff">Software Developer</text>
+<text x="426" y="306" fill="#9f7cff">EDUCATION</text><text x="565" y="306" fill="#e1e9ff">Master of Computer Applications</text>
+<text x="426" y="343" fill="#9f7cff">LOCATION</text><text x="565" y="343" fill="#e1e9ff">Mysuru, Karnataka, India</text></g>
+<text x="426" y="399" fill="#26e8f6" font-size="14" letter-spacing="2.5">EXPERIENCE</text><text x="426" y="434" fill="#ecf2ff" font-size="15">St. Philomena's College (Autonomous)</text><text x="426" y="458" fill="#95a4d2" font-size="12">Institutional ERP · Mysuru</text>
+<text x="426" y="493" fill="#e1e9ff" font-size="12">Application development · database operations</text><text x="426" y="518" fill="#e1e9ff" font-size="12">Technical troubleshooting · process improvements</text>
+<text x="426" y="568" fill="#26e8f6" font-size="14" letter-spacing="2.5">CORE TOOLKIT</text>
+<text x="426" y="601" fill="#dce5ff" font-size="12">PHP · Laravel · Python · REST APIs</text><text x="426" y="627" fill="#dce5ff" font-size="12">MySQL · PostgreSQL</text>
+<text x="426" y="677" fill="#26e8f6" font-size="14" letter-spacing="2.5">AI-ASSISTED ENGINEERING</text><text x="426" y="710" fill="#dce5ff" font-size="12">Claude Code · ChatGPT · coding agents</text><text x="426" y="736" fill="#95a4d2" font-size="11">Exploring locally hosted models, LLMs, RAG, embeddings</text>
+<a href="https://github.com/melvinrider010"><rect x="424" y="779" width="490" height="38" rx="19" fill="#131842" stroke="#7245c7"/><text x="442" y="803" fill="#f477d8" font-size="12">GitHub</text><text x="508" y="803" fill="#cfd8ff" font-size="12">github.com/melvinrider010</text></a>
+<a href="https://www.linkedin.com/in/melvin-moses-6589ba381"><rect x="424" y="828" width="490" height="38" rx="19" fill="#131842" stroke="#315caa"/><text x="442" y="852" fill="#53c9ff" font-size="12">LinkedIn</text><text x="508" y="852" fill="#cfd8ff" font-size="12">melvin-moses-6589ba381</text></a>
+<text x="426" y="898" fill="#91a2d2" font-size="11">melvinmoses.dev@gmail.com · +91 9008028258</text>
+<!-- About and work sections -->
+<rect x="44" y="964" width="912" height="350" rx="20" fill="url(#panel)" stroke="#624ab2" stroke-width="1.5"/>
+<text x="68" y="1001" fill="#26e8f6" font-size="14" letter-spacing="2.5">ABOUT ME</text>
+<text x="68" y="1044" fill="#dbe4ff" font-size="12">MCA graduate with practical experience in ERP and backend work.</text><text x="68" y="1068" fill="#dbe4ff" font-size="12">Database operations, troubleshooting, and process improvement.</text><text x="68" y="1092" fill="#dbe4ff" font-size="12">Interested in useful software and AI-assisted development.</text>
+<text x="68" y="1155" fill="#9a83ff" font-size="12" letter-spacing="1.5">WHAT I BRING</text><text x="68" y="1185" fill="#e1e9ff" font-size="12">ERP systems · API development · database management</text><text x="68" y="1210" fill="#e1e9ff" font-size="12">Troubleshooting · workflow and process improvement</text>
+<line x1="500" y1="990" x2="500" y2="1288" stroke="#34447e"/>
+<text x="530" y="1001" fill="#26e8f6" font-size="14" letter-spacing="2.5">PROFILE DETAILS</text>
+<text x="530" y="1045" fill="#9a83ff" font-size="11">EXPERIENCE</text><text x="650" y="1045" fill="#e5ebff" font-size="12">Institutional ERP</text><text x="650" y="1068" fill="#91a2d2" font-size="11">St. Philomena's College · Mysuru</text>
+<text x="530" y="1112" fill="#9a83ff" font-size="11">BACKEND</text><text x="650" y="1112" fill="#e5ebff" font-size="12">PHP · Laravel · REST APIs</text>
+<text x="530" y="1154" fill="#9a83ff" font-size="11">DATA</text><text x="650" y="1154" fill="#e5ebff" font-size="12">MySQL · PostgreSQL</text>
+<text x="530" y="1196" fill="#9a83ff" font-size="11">AI EXPLORATION</text><text x="650" y="1196" fill="#e5ebff" font-size="12">LLMs · RAG · embeddings</text>
+<text x="530" y="1238" fill="#9a83ff" font-size="11">TOOLS</text><text x="650" y="1238" fill="#e5ebff" font-size="12">Claude Code · ChatGPT</text>
+<!-- Technology pills -->
+<rect x="44" y="1338" width="912" height="382" rx="20" fill="url(#panel)" stroke="#4e58a9" stroke-width="1.5"/>
+<text x="68" y="1377" fill="#26e8f6" font-size="14" letter-spacing="2.5">TECH STACK</text>
+<g font-size="12" text-anchor="middle">
+<g fill="#111942" stroke="#39dff4"><rect x="68" y="1404" width="158" height="42" rx="21"/><rect x="238" y="1404" width="158" height="42" rx="21"/><rect x="408" y="1404" width="158" height="42" rx="21"/><rect x="578" y="1404" width="158" height="42" rx="21"/><rect x="748" y="1404" width="180" height="42" rx="21"/></g>
+<text x="147" y="1430" fill="#e7efff">PHP</text><text x="317" y="1430" fill="#e7efff">Laravel</text><text x="487" y="1430" fill="#e7efff">Python</text><text x="657" y="1430" fill="#e7efff">REST APIs</text><text x="838" y="1430" fill="#e7efff">MySQL</text>
+<g fill="#17153e" stroke="#a45bec"><rect x="68" y="1462" width="158" height="42" rx="21"/><rect x="238" y="1462" width="158" height="42" rx="21"/><rect x="408" y="1462" width="158" height="42" rx="21"/><rect x="578" y="1462" width="158" height="42" rx="21"/><rect x="748" y="1462" width="180" height="42" rx="21"/></g>
+<text x="147" y="1488" fill="#e7efff">PostgreSQL</text><text x="317" y="1488" fill="#e7efff">Claude Code</text><text x="487" y="1488" fill="#e7efff">ChatGPT</text><text x="657" y="1488" fill="#e7efff">Local AI</text><text x="838" y="1488" fill="#e7efff">Embeddings</text>
+<g fill="#111942" stroke="#39dff4"><rect x="68" y="1520" width="198" height="42" rx="21"/><rect x="284" y="1520" width="198" height="42" rx="21"/><rect x="500" y="1520" width="198" height="42" rx="21"/><rect x="716" y="1520" width="212" height="42" rx="21"/></g>
+<text x="167" y="1546" fill="#e7efff">LLMs</text><text x="383" y="1546" fill="#e7efff">RAG</text><text x="599" y="1546" fill="#e7efff">Embeddings</text><text x="822" y="1546" fill="#e7efff">AI coding agents</text>
+</g>
+<text x="68" y="1640" fill="#91a2d2" font-size="11">PRACTICAL SOFTWARE · CONTINUOUS LEARNING · INTELLIGENT APPLICATIONS</text><path d="M68 1663H932" stroke="#34447e"/>
+<text x="500" y="1698" text-anchor="middle" fill="#37dff6" font-size="12" letter-spacing="2">MELVIN S. MOSES  ·  MYSURU, INDIA</text>
+<text x="500" y="1742" text-anchor="middle" fill="#91a2d2" font-size="11">BUILD · LEARN · IMPROVE</text>
+</svg>
+
